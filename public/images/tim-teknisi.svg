@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" fill="none">
+  <rect width="800" height="600" rx="24" fill="#ECFDF5" fill-opacity="0.25"/>
+  <rect width="800" height="600" rx="24" fill="#EEF7FF"/>
+  <rect x="0" y="465" width="800" height="135" fill="#D8ECFA"/>
+
+  <!-- Background Soft Shapes -->
+  <circle cx="400" cy="260" r="210" fill="#E0F2FE"/>
+
+  <!-- Technician 1 (Left) -->
+  <g transform="translate(135, 165)">
+    <rect x="38" y="190" width="88" height="110" rx="16" fill="#0F2942"/>
+    <path d="M22 86 C22 68 42 58 82 58 C122 58 142 68 142 86 L150 205 L14 205 Z" fill="#0EA5E9"/>
+    <circle cx="82" cy="36" r="28" fill="#FDBA74"/>
+    <path d="M54 28 C56 8 108 8 110 28 Z" fill="#0F2942"/>
+    <rect x="28" y="170" width="60" height="44" rx="10" fill="#1E293B"/>
+  </g>
+
+  <!-- Technician 3 (Right) -->
+  <g transform="translate(505, 165)">
+    <rect x="38" y="190" width="88" height="110" rx="16" fill="#0F2942"/>
+    <path d="M22 86 C22 68 42 58 82 58 C122 58 142 68 142 86 L150 205 L14 205 Z" fill="#0EA5E9"/>
+    <circle cx="82" cy="36" r="28" fill="#FDBA74"/>
+    <path d="M54 28 C56 8 108 8 110 28 Z" fill="#0F2942"/>
+    <rect x="78" y="165" width="52" height="58" rx="8" fill="#FFFFFF" stroke="#94A3B8" stroke-width="2"/>
+  </g>
+
+  <!-- Lead Technician (Center) -->
+  <g transform="translate(310, 125)">
+    <rect x="42" y="210" width="96" height="130" rx="16" fill="#0F2942"/>
+    <path d="M20 96 C20 74 44 62 90 62 C136 62 160 74 160 96 L168 232 L12 232 Z" fill="#0284C7"/>
+    <path d="M68 62 L90 90 L112 62" fill="#FFFFFF"/>
+    <circle cx="90" cy="36" r="32" fill="#FDBA74"/>
+    <path d="M56 30 C58 6 122 6 124 30 Z" fill="#0F2942"/>
+    <rect x="46" y="24" width="60" height="9" rx="4" fill="#38BDF8"/>
+    <!-- Toolkit Box -->
+    <rect x="44" y="210" width="92" height="54" rx="12" fill="#0F2942" stroke="#38BDF8" stroke-width="3"/>
+    <rect x="74" y="198" width="32" height="14" rx="5" fill="#38BDF8"/>
+  </g>
+
+  <!-- Certification Banner -->
+  <rect x="210" y="42" width="380" height="58" rx="16" fill="#FFFFFF" stroke="#BAE6FD" stroke-width="2"/>
+  <circle cx="248" cy="71" r="15" fill="#E0F2FE"/>
+  <path d="M241 71 L246 76 L256 66" stroke="#0284C7" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="276" y="76" fill="#0F2942" font-family="sans-serif" font-size="16" font-weight="800">Tim Teknisi Bersertifikat &amp; Terlatih</text>
+</svg>

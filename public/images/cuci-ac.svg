@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" fill="none">
+  <rect width="800" height="600" rx="24" fill="#EFF8FF"/>
+  <rect x="0" y="470" width="800" height="130" fill="#DCEEFB"/>
+
+  <!-- Wall AC Unit -->
+  <rect x="190" y="95" width="420" height="125" rx="22" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="3"/>
+  <rect x="215" y="128" width="370" height="44" rx="10" fill="#E0F2FE"/>
+  <!-- Evaporator fins -->
+  <g stroke="#7DD3FC" stroke-width="2">
+    <line x1="230" y1="138" x2="570" y2="138"/>
+    <line x1="230" y1="148" x2="570" y2="148"/>
+    <line x1="230" y1="158" x2="570" y2="158"/>
+  </g>
+
+  <!-- Waterproof AC Cleaning Cover Funnel -->
+  <path d="M178 190 L622 190 L555 340 L245 340 Z" fill="#38BDF8" fill-opacity="0.24" stroke="#0284C7" stroke-width="3"/>
+  <path d="M385 340 L415 340 L415 430 L385 430 Z" fill="#0EA5E9" fill-opacity="0.35"/>
+
+  <!-- Water Bucket -->
+  <path d="M342 430 L458 430 L444 520 L356 520 Z" fill="#0284C7"/>
+  <ellipse cx="400" cy="430" rx="58" ry="12" fill="#38BDF8"/>
+
+  <!-- High-pressure Jet Wand Spray -->
+  <path d="M95 270 L255 182" stroke="#0F2942" stroke-width="10" stroke-linecap="round"/>
+  <path d="M255 182 L315 150" stroke="#06B6D4" stroke-width="4" stroke-dasharray="6 6" stroke-linecap="round"/>
+  <circle cx="330" cy="145" r="7" fill="#38BDF8"/>
+  <circle cx="352" cy="156" r="5" fill="#06B6D4"/>
+  <circle cx="315" cy="166" r="6" fill="#0EA5E9"/>
+
+  <!-- Protective Floor Mat -->
+  <rect x="220" y="516" width="360" height="18" rx="9" fill="#0F2942" opacity="0.16"/>
+
+  <!-- Badge -->
+  <rect x="525" y="42" width="225" height="64" rx="16" fill="#FFFFFF" stroke="#BAE6FD" stroke-width="2"/>
+  <circle cx="560" cy="74" r="16" fill="#D1FAE5"/>
+  <path d="M553 74 L558 79 L568 69" stroke="#059669" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="588" y="69" fill="#0F2942" font-family="sans-serif" font-size="14" font-weight="800">Cover Anti-Ciprat</text>
+  <text x="588" y="88" fill="#475569" font-family="sans-serif" font-size="12" font-weight="600">Lantai &amp; Dinding Aman</text>
+</svg>

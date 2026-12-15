@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 640" fill="none">
+  <defs>
+    <linearGradient id="bgSky" x1="0" y1="0" x2="960" y2="640" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#E0F2FE"/>
+      <stop offset="55%" stop-color="#F0F9FF"/>
+      <stop offset="100%" stop-color="#ECFEFF"/>
+    </linearGradient>
+    <linearGradient id="acBody" x1="180" y1="90" x2="620" y2="220" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#F1F5F9"/>
+    </linearGradient>
+    <linearGradient id="airFlow" x1="400" y1="220" x2="400" y2="410" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#06B6D4" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="960" height="640" rx="28" fill="url(#bgSky)"/>
+
+  <!-- Soft architectural wall & floor -->
+  <rect x="0" y="490" width="960" height="150" fill="#E2EEF8"/>
+  <line x1="0" y1="490" x2="960" y2="490" stroke="#CBD5E1" stroke-width="2"/>
+
+  <!-- Window light -->
+  <rect x="64" y="90" width="130" height="230" rx="16" fill="#FFFFFF" stroke="#BAE6FD" stroke-width="3"/>
+  <rect x="78" y="104" width="102" height="96" rx="8" fill="#E0F2FE"/>
+  <rect x="78" y="210" width="102" height="96" rx="8" fill="#E0F2FE"/>
+
+  <!-- Cool airflow cone -->
+  <path d="M265 215 L560 215 L635 425 L190 425 Z" fill="url(#airFlow)"/>
+  <path d="M295 245 Q280 300 250 355" stroke="#0EA5E9" stroke-width="4" stroke-linecap="round" stroke-dasharray="10 10" opacity="0.55"/>
+  <path d="M365 245 Q360 305 345 365" stroke="#06B6D4" stroke-width="4" stroke-linecap="round" stroke-dasharray="10 10" opacity="0.6"/>
+  <path d="M445 245 Q455 305 470 365" stroke="#0EA5E9" stroke-width="4" stroke-linecap="round" stroke-dasharray="10 10" opacity="0.55"/>
+  <path d="M515 245 Q540 300 570 355" stroke="#06B6D4" stroke-width="4" stroke-linecap="round" stroke-dasharray="10 10" opacity="0.45"/>
+
+  <!-- Modern Split AC Unit -->
+  <rect x="230" y="96" width="370" height="120" rx="22" fill="url(#acBody)" stroke="#CBD5E1" stroke-width="3"/>
+  <rect x="246" y="112" width="338" height="8" rx="4" fill="#E2E8F0"/>
+  <!-- LED display -->
+  <rect x="524" y="138" width="52" height="26" rx="8" fill="#0F2942"/>
+  <text x="550" y="156" text-anchor="middle" fill="#38BDF8" font-family="monospace" font-size="14" font-weight="700">18°C</text>
+  <!-- Vent flap -->
+  <rect x="256" y="190" width="318" height="16" rx="8" fill="#0284C7" opacity="0.18"/>
+  <rect x="262" y="195" width="306" height="6" rx="3" fill="#0284C7"/>
+
+  <!-- Modern Sofa -->
+  <rect x="130" y="395" width="330" height="95" rx="20" fill="#FFFFFF" stroke="#BAE6FD" stroke-width="3"/>
+  <rect x="150" y="365" width="290" height="50" rx="16" fill="#F0F9FF" stroke="#BAE6FD" stroke-width="2"/>
+  <rect x="166" y="380" width="70" height="44" rx="12" fill="#38BDF8" opacity="0.35"/>
+  <rect x="248" y="380" width="70" height="44" rx="12" fill="#06B6D4" opacity="0.25"/>
+  <rect x="160" y="490" width="14" height="22" rx="4" fill="#64748B"/>
+  <rect x="415" y="490" width="14" height="22" rx="4" fill="#64748B"/>
+
+  <!-- Potted Plant -->
+  <rect x="68" y="425" width="44" height="65" rx="10" fill="#0284C7" opacity="0.2"/>
+  <ellipse cx="90" cy="398" rx="24" ry="34" fill="#10B981" opacity="0.75"/>
+  <ellipse cx="72" cy="408" rx="16" ry="22" fill="#059669" opacity="0.7"/>
+
+  <!-- Technician Inspecting with Tablet / Thermometer -->
+  <g transform="translate(610, 175)">
+    <!-- Legs -->
+    <rect x="52" y="210" width="28" height="115" rx="12" fill="#0F2942"/>
+    <rect x="92" y="210" width="28" height="115" rx="12" fill="#1E3A5F"/>
+    <!-- Shoes -->
+    <rect x="46" y="314" width="40" height="18" rx="9" fill="#334155"/>
+    <rect x="90" y="314" width="40" height="18" rx="9" fill="#334155"/>
+    <!-- Polo Shirt -->
+    <path d="M36 92 C36 74 54 64 86 64 C118 64 136 74 136 92 L144 214 C144 222 138 228 130 228 L42 228 C34 228 28 222 28 214 Z" fill="#0284C7"/>
+    <!-- Shirt Collar & Badge -->
+    <path d="M68 64 L86 88 L104 64" fill="#FFFFFF"/>
+    <circle cx="110" cy="122" r="10" fill="#38BDF8"/>
+    <!-- Head & Cap -->
+    <circle cx="86" cy="38" r="28" fill="#FDBA74"/>
+    <path d="M56 32 C56 12 72 4 88 4 C104 4 118 14 118 32 Z" fill="#0F2942"/>
+    <rect x="46" y="26" width="52" height="8" rx="4" fill="#0284C7"/>
+    <!-- Left Arm pointing infrared thermometer up -->
+    <path d="M40 100 L-22 68 L-10 48 L48 76 Z" fill="#0284C7"/>
+    <rect x="-46" y="36" width="32" height="20" rx="6" fill="#0F2942"/>
+    <circle cx="-46" cy="46" r="4" fill="#22D3EE"/>
+    <!-- Right Arm holding checklist -->
+    <path d="M132 104 L164 160 L144 172 L116 122 Z" fill="#0284C7"/>
+    <rect x="134" y="148" width="46" height="58" rx="8" fill="#FFFFFF" stroke="#94A3B8" stroke-width="2"/>
+    <line x1="144" y1="164" x2="170" y2="164" stroke="#0EA5E9" stroke-width="3" stroke-linecap="round"/>
+    <line x1="144" y1="176" x2="166" y2="176" stroke="#94A3B8" stroke-width="3" stroke-linecap="round"/>
+    <line x1="144" y1="188" x2="168" y2="188" stroke="#10B981" stroke-width="3" stroke-linecap="round"/>
+  </g>
+
+  <!-- Floating Diagnostic Card -->
+  <g transform="translate(650, 74)">
+    <rect width="244" height="86" rx="18" fill="#FFFFFF" stroke="#BAE6FD" stroke-width="2"/>
+    <circle cx="38" cy="43" r="18" fill="#E0F2FE"/>
+    <path d="M38 33 V53 M28 43 H48" stroke="#0284C7" stroke-width="3" stroke-linecap="round"/>
+    <text x="70" y="36" fill="#64748B" font-family="sans-serif" font-size="13" font-weight="600">Diagnosa Udara</text>
+    <text x="70" y="60" fill="#0F2942" font-family="sans-serif" font-size="18" font-weight="800">Dingin Optimal ✓</text>
+  </g>
+</svg>
